@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hidrolisis Garam</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(120deg, #74ebd5, #ACB6E5);
+    color: #333;
+    overflow-x: hidden;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+}
+
+h1 {
+    animation: fadeIn 2s ease;
+}
+
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    animation: slideUp 1s ease;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    background: #4CAF50;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+.quiz {
+    margin-top: 10px;
+}
+
+.hidden {
+    display: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(255,255,255,0.2);
+}
+
+/* Animasi */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes slideUp {
+    from {transform: translateY(50px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌊 Hidrolisis Garam</h1>
+    <p>Media Pembelajaran Interaktif</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>📌 Pengertian</h2>
+<p>Hidrolisis garam adalah reaksi antara ion garam dengan air yang dapat menghasilkan sifat asam, basa, atau netral.</p>
+</div>
+
+<div class="card">
+<h2>📌 Jenis Hidrolisis</h2>
+<ul>
+<li>Asam kuat + basa kuat → Netral</li>
+<li>Asam lemah + basa kuat → Basa</li>
+<li>Asam kuat + basa lemah → Asam</li>
+<li>Asam lemah + basa lemah → Tergantung Ka & Kb</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>🧪 Contoh Kehidupan</h2>
+<ul>
+<li>Sabun → bersifat basa</li>
+<li>Soda kue → membantu kue mengembang</li>
+<li>NH₄Cl → bersifat asam</li>
+<li>Obat maag → menetralkan asam lambung</li>
+</ul>
+</div>
+
+<!-- QUIZ 1 -->
+<div class="card">
+<h2>🧠 Quiz 1</h2>
+<p>Garam dari asam kuat dan basa kuat bersifat?</p>
+
+<div class="quiz">
+<button onclick="jawab1('A')">A. Asam</button>
+<button onclick="jawab1('B')">B. Basa</button>
+<button onclick="jawab1('C')">C. Netral</button>
+<p id="hasil1"></p>
+</div>
+</div>
+
+<!-- QUIZ 2 -->
+<div class="card">
+<h2>🧠 Quiz 2</h2>
+<p>Contoh garam yang bersifat basa adalah?</p>
+
+<div class="quiz">
+<button onclick="jawab2('A')">A. NH₄Cl</button>
+<button onclick="jawab2('B')">B. NaCl</button>
+<button onclick="jawab2('C')">C. CH₃COONa</button>
+<p id="hasil2"></p>
+</div>
+</div>
+
+<!-- QUIZ 3 -->
+<div class="card">
+<h2>🧠 Quiz 3</h2>
+<p>Soda kue digunakan karena bersifat?</p>
+
+<div class="quiz">
+<button onclick="jawab3('A')">A. Asam</button>
+<button onclick="jawab3('B')">B. Basa</button>
+<button onclick="jawab3('C')">C. Netral</button>
+<p id="hasil3"></p>
+</div>
+</div>
+
+</div>
+
+<footer>
+    <h3>👤 Profil Pembuat</h3>
+    <p>Alaika Mausyafiqul Ibnutasya</p>
+    <p>XI-3</p>
+    <p>SMAN 1 PASIRIAN</p>
+</footer>
+
+<script>
+function jawab1(pilih) {
+    let hasil = document.getElementById("hasil1");
+    if(pilih === 'C'){
+        hasil.innerHTML = "✅ Benar! Netral";
+        hasil.style.color = "green";
+    } else {
+        hasil.innerHTML = "❌ Salah!";
+        hasil.style.color = "red";
+    }
+}
+
+function jawab2(pilih) {
+    let hasil = document.getElementById("hasil2");
+    if(pilih === 'C'){
+        hasil.innerHTML = "✅ Benar!";
+        hasil.style.color = "green";
+    } else {
+        hasil.innerHTML = "❌ Salah!";
+        hasil.style.color = "red";
+    }
+}
+
+function jawab3(pilih) {
+    let hasil = document.getElementById("hasil3");
+    if(pilih === 'B'){
+        hasil.innerHTML = "✅ Benar!";
+        hasil.style.color = "green";
+    } else {
+        hasil.innerHTML = "❌ Salah!";
+        hasil.style.color = "red";
+    }
+}
+</script>
+
+</body>
+</html>
